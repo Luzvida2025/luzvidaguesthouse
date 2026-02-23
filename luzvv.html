@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LuzVida Guesthouse | Polokwane</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,sans-serif;}
+body{scroll-behavior:smooth;background:#f5f5f5;}
+
+/* HERO */
+header{
+height:100vh;
+background:linear-gradient(rgba(0,0,0,.6),rgba(0,0,0,.6)),
+url('https://i.postimg.cc/bryXRGyv/IMG-20260220-WA0016.jpg' ) center/cover;
+color:white;
+display:flex;
+flex-direction:column;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+header h1{font-size:3rem;}
+header p{margin:15px 0;}
+.hero-buttons{display:flex;gap:15px;flex-wrap:wrap;}
+.hero-buttons button{
+padding:10px 25px;border:none;border-radius:25px;
+background:#c8a96a;color:white;font-weight:600;cursor:pointer;
+}
+.hero-buttons button:hover{background:white;color:#c8a96a;}
+
+/* SECTIONS */
+section{padding:70px 20px;text-align:center;}
+h2{margin-bottom:20px;color:#333;}
+
+/* SERVICES */
+.services{display:flex;flex-wrap:wrap;justify-content:center;gap:20px;}
+.service-box{
+background:white;padding:20px;border-radius:10px;
+width:220px;box-shadow:0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* SLIDER */
+.slider{max-width:470px;margin:auto;overflow:hidden;}
+.slides{display:flex;width:300%;animation:slide 10s infinite;}
+.slides img{width:400%;height:560px;object-fit:cover;}
+@keyframes slide{
+0%,30%{margin-left:0;}
+35%,65%{margin-left:-100%;}
+70%,100%{margin-left:-200%;}
+}
+
+/* FORM */
+form{max-width:500px;margin:auto;display:flex;flex-direction:column;gap:12px;}
+input,select,textarea{
+padding:10px;border:1px solid #ccc;border-radius:5px;
+}
+form button{
+padding:10px;background:#c8a96a;color:white;border:none;font-weight:600;
+}
+form button:hover{background:#333;}
+
+/* SOCIAL */
+.social a{
+margin:0 10px;text-decoration:none;font-weight:600;color:#c8a96a;
+}
+
+/* WHATSAPP */
+.whatsapp{
+position:fixed;bottom:20px;right:20px;
+background:#25D366;color:white;padding:15px;
+border-radius:50%;font-size:22px;text-decoration:none;
+}
+
+/* FOOTER */
+footer{background:#111;color:white;text-align:center;padding:15px;}
+</style>
+</head>
+
+<body>
+
+<!-- HERO -->
+<header>
+<h1>LuzVida Guesthouse</h1>
+<p>Where hospitality meets warmth.</p>
+
+<div class="hero-buttons">
+<button onclick="go('about')"><font size="1">About</button></font>
+<button onclick="go('booking')"><font size="1">Book Now</button></font>
+<button onclick="go('contact')"><font size="1">Contact</button></font>
+<button onclick="go('location')"><font size="1">Location</button></font>
+</div>
+</font>
+</header>
+
+<!-- ABOUT -->
+<section id="about">
+<h2>About Us</h2>
+<p>At LuzVida, we're passionate about creating a home that feels like haven.<br/> Our team of hospitality experts are dedicated to delivering exceptional service, ensuring that every guest feels valued, relaxed, and inspired</p>
+
+<div class="services">
+<div class="service-box">Comfortable Rooms</div>
+<div class="service-box">Free WiFi</div>
+<div class="service-box">Secured Parking</div>
+<div class="service-box">Self Catering</div>
+</div>
+</section>
+
+<!-- GALLERY -->
+<section>
+<h2>Gallery</h2>
+<div class="slider">
+<div class="slides">
+<img src="https://i.postimg.cc/MZ4YjW1Z/1000054226.jpg" alt="Room">    
+<img src="https://i.postimg.cc/ydHMKmYp/IMG-20260220-WA0020.jpg" alt="Room">
+<img src="https://i.postimg.cc/pVkwNnNS/IMG-20260220-WA0015.jpg" alt="Hall">
+<img src="https://i.postimg.cc/DzVDQrsg/IMG-20260220-WA0017.jpg" alt="Bar">
+<img src="https://i.postimg.cc/j5xMvZjP/IMG-20260220-WA0018.jpg" alt="Bar">
+</div>
+</div>
+</section>
+
+<!-- BOOKING -->
+<section id="booking">
+<h2>Book Your Stay</h2>
+
+<form action="https://api.web3forms.com/submit" method="POST">
+  <input type="hidden" name="access_key" value="3a490992-33f5-409d-a2af-e7b9ae7934bf">
+<input type="text" name="name" placeholder="Full Name" required>
+<input type="tel" placeholder="Phone Number" required>
+<input type="email" name="email" placeholder="Email" required>
+<label><p style="text-align:left;">Check-in Date</label></p>
+<p style="text-align:left;"><input type="date" name="Check-in" required></p>
+<label><p style="text-align:left;">Check-out Date</label></p>
+<p style="text-align:left;"><input type="date" name="Check-out" required></p>
+<label><p style="text-align:left;">Select</label></p>
+<p style="text-align:left;"><select name="Room Type" required></p>
+<option value="">Room Type</option>
+<option>Standard - R600</option>
+<option>Luxury standard - R700</option>
+<option>Sharing - R800</option>
+</select>
+<label><p style="text-align:left;">Any</label></p>
+<p style="text-align:left;"><textarea name="Message" placeholder="Special Requests"></textarea></p>
+<p style="text-align:left;"><button type="submit">Confirm Booking</button></p>
+</form>
+</section>
+
+<!-- CONTACT -->
+<section id="contact">
+<h2>Contact Us</h2>
+<p>Email: <a href="luzvidaguesthouse@gmail.com">luzvidaguesthouse@gmail.com</p></a>
+<p>Phone: <a href="tel:+27791167736">+27 79 116 7736</p></a>
+
+<div class="social">
+<a href="https://www.facebook.com/profile.php?id=61586578856327">Facebook</a>
+</div>
+</section>
+
+<!-- LOCATION -->
+<section id="location">
+<h2>Location</h2>
+<iframe 
+src="https://www.google.com/maps?q=46A+Magazyn+Street+Polokwane&output=embed"
+width="100%" height="300" style="border:0;" loading="lazy">
+</iframe>
+</section>
+
+<footer>
+© 2025 LuzVida Guesthouse | 46A Magazyn Street, Polokwane
+</footer>
+
+<!-- WHATSAPP -->
+<a class="whatsapp" href="https://wa.me/27713510900" target="_blank">💬</a>
+
+<script>
+function go(id){
+document.getElementById(id).scrollIntoView({behavior:"smooth"});
+}
+</script>
+
+</body>
+</html>
